@@ -1,30 +1,30 @@
 {
   "gold": {
-    "date": "02/12/2026",
-    "price": 11490,
-    "weekly_avg": 11580.71,
-    "monthly_avg": 12373.83,
-    "weekly_difference_pct": -0.78,
-    "monthly_difference_pct": -7.14,
-    "sma20_distance_pct": -4.61,
-    "boll_position_pct": 26.47,
-    "rsi14": 26.14,
-    "buy_score": 80,
-    "recommendation": "Good Time To Buy",
-    "reasoning": "Price is slightly below weekly average. Price is well below monthly average. RSI indicates oversold conditions. Lower half of Bollinger range. Price below SMA20 (undervalued trend)."
+    "date": "03/12/2026",
+    "price": 11755,
+    "weekly_avg": 11628.57,
+    "monthly_avg": 12325.83,
+    "weekly_difference_pct": 1.09,
+    "monthly_difference_pct": -4.63,
+    "sma20_distance_pct": -1.82,
+    "boll_position_pct": 39.64,
+    "rsi14": 35.07,
+    "buy_score": 55,
+    "recommendation": "Fair Price",
+    "reasoning": "Price is above weekly average. Price is well below monthly average. RSI mildly undervalued. Lower half of Bollinger range. Price below SMA20 (undervalued trend)."
   },
   "silver": {
-    "date": "02/12/2026",
-    "price": 170,
-    "weekly_avg": 170.0,
-    "monthly_avg": 189.33,
-    "weekly_difference_pct": 0.0,
-    "monthly_difference_pct": -10.21,
-    "sma20_distance_pct": -6.34,
-    "boll_position_pct": 26.94,
-    "rsi14": 25.0,
-    "buy_score": 70,
+    "date": "03/12/2026",
+    "price": 175,
+    "weekly_avg": 171.43,
+    "monthly_avg": 188.0,
+    "weekly_difference_pct": 2.08,
+    "monthly_difference_pct": -6.91,
+    "sma20_distance_pct": -2.78,
+    "boll_position_pct": 38.88,
+    "rsi14": 33.33,
+    "buy_score": 55,
     "recommendation": "Fair Price",
-    "reasoning": "Price is above weekly average. Price is well below monthly average. RSI indicates oversold conditions. Lower half of Bollinger range. Price below SMA20 (undervalued trend)."
+    "reasoning": "Price is above weekly average. Price is well below monthly average. RSI mildly undervalued. Lower half of Bollinger range. Price below SMA20 (undervalued trend)."
   }
 }
