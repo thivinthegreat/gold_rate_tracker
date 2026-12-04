@@ -1,5 +1,34 @@
 {
   "1": {
+    "date": "04/12/2026",
+    "gold": 11800,
+    "silver": 175,
+    "sma7_gold": 11665.71,
+    "sma20_gold": 11912.0,
+    "sma30_gold": 12284.5,
+    "ema12_gold": 11757.94,
+    "ema26_gold": 12096.99,
+    "macd_gold": -339.05,
+    "macd_signal_gold": -386.21,
+    "macd_hist_gold": 47.16,
+    "rsi14_gold": 40.5,
+    "boll_sma20_gold": NaN,
+    "boll_upper_gold": 12842.34,
+    "boll_lower_gold": 10981.66,
+    "sma7_silver": 172.86,
+    "sma20_silver": 178.75,
+    "sma30_silver": 186.83,
+    "ema12_silver": 175.17,
+    "ema26_silver": 184.57,
+    "macd_silver": -9.4,
+    "macd_signal_silver": -11.12,
+    "macd_hist_silver": 1.71,
+    "rsi14_silver": 37.5,
+    "boll_sma20_silver": NaN,
+    "boll_upper_silver": 199.24,
+    "boll_lower_silver": 158.26
+  },
+  "2": {
     "date": "03/12/2026",
     "gold": 11755,
     "silver": 175,
@@ -28,7 +57,7 @@
     "boll_upper_silver": 202.48,
     "boll_lower_silver": 157.52
   },
-  "2": {
+  "3": {
     "date": "02/12/2026",
     "gold": 11490,
     "silver": 170,
@@ -57,7 +86,7 @@
     "boll_upper_silver": 206.44,
     "boll_lower_silver": 156.56
   },
-  "3": {
+  "4": {
     "date": "01/12/2026",
     "gold": 11550,
     "silver": 175,
@@ -86,7 +115,7 @@
     "boll_upper_silver": 209.66,
     "boll_lower_silver": 156.84
   },
-  "4": {
+  "5": {
     "date": "30/11/2026",
     "gold": 11745,
     "silver": 175,
@@ -115,7 +144,7 @@
     "boll_upper_silver": 212.56,
     "boll_lower_silver": 156.94
   },
-  "5": {
+  "6": {
     "date": "28/11/2026",
     "gold": 11720,
     "silver": 170,
@@ -144,7 +173,7 @@
     "boll_upper_silver": 215.06,
     "boll_lower_silver": 157.44
   },
-  "6": {
+  "7": {
     "date": "27/11/2026",
     "gold": 11600,
     "silver": 170,
@@ -172,34 +201,5 @@
     "boll_sma20_silver": NaN,
     "boll_upper_silver": 217.86,
     "boll_lower_silver": 158.64
-  },
-  "7": {
-    "date": "26/11/2026",
-    "gold": 11540,
-    "silver": 165,
-    "sma7_gold": 11604.29,
-    "sma20_gold": 12428.5,
-    "sma30_gold": 12621.83,
-    "ema12_gold": 11935.92,
-    "ema26_gold": 12401.25,
-    "macd_gold": -465.33,
-    "macd_signal_gold": -380.28,
-    "macd_hist_gold": -85.05,
-    "rsi14_gold": 15.35,
-    "boll_sma20_gold": NaN,
-    "boll_upper_gold": 13808.15,
-    "boll_lower_gold": 11048.85,
-    "sma7_silver": 172.86,
-    "sma20_silver": 189.75,
-    "sma30_silver": 197.5,
-    "ema12_silver": 179.3,
-    "ema26_silver": 192.78,
-    "macd_silver": -13.49,
-    "macd_signal_silver": -12.09,
-    "macd_hist_silver": -1.4,
-    "rsi14_silver": 0.0,
-    "boll_sma20_silver": NaN,
-    "boll_upper_silver": 218.49,
-    "boll_lower_silver": 161.01
   }
 }
